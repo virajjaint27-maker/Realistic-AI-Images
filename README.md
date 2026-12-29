@@ -30,9 +30,7 @@
   <img src="https://img.shields.io/badge/Claude%20Skill-SKILL.md-lightgrey.svg" alt="Claude Skill">
   <img src="https://img.shields.io/badge/Templates-18%20(13%20film%20%2B%205%20product)-brightgreen.svg" alt="18 templates">
   <img src="https://img.shields.io/badge/Genre%20looks-10%20locked%20blocks-orange.svg" alt="10 genre looks">
-  <!-- After publishing, replace YOUR-USERNAME and uncomment:
-  <a href="https://github.com/YOUR-USERNAME/realistic-ai-images/actions/workflows/validate.yml"><img src="https://github.com/YOUR-USERNAME/realistic-ai-images/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
-  -->
+  <a href="https://github.com/virajjaint27-maker/realistic-ai-images/actions/workflows/validate.yml"><img src="https://github.com/virajjaint27-maker/realistic-ai-images/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
 </p>
 
 ---
