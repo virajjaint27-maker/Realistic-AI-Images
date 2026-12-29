@@ -31,12 +31,13 @@
   <img src="https://img.shields.io/badge/Templates-18%20(13%20film%20%2B%205%20product)-brightgreen.svg" alt="18 templates">
   <img src="https://img.shields.io/badge/Genre%20looks-10%20locked%20blocks-orange.svg" alt="10 genre looks">
   <!-- After publishing, replace YOUR-USERNAME and uncomment:
-  <a href="https://github.com/YOUR-USERNAME/ai-filmmaking-field-guide-skill/actions/workflows/validate.yml"><img src="https://github.com/YOUR-USERNAME/ai-filmmaking-field-guide-skill/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
+  <a href="https://github.com/YOUR-USERNAME/realistic-ai-images/actions/workflows/validate.yml"><img src="https://github.com/YOUR-USERNAME/realistic-ai-images/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
   -->
 </p>
 
 ---
 
+<a id="quick-start"></a>
 ## The problem this skill kills
 
 AI video models are fast, literal crews with **no memory, no cinematographer, and no director**. Left alone, everything they make drifts — faces change between cuts, rooms reinvent themselves, cameras turn glassy-smooth, and every clip slides back into the same glossy teal-and-orange advert.
@@ -77,6 +78,52 @@ A beginner writes a wish. The skill writes instructions the model can follow:
 | *"Cinematic 4K shot of a sad Korean woman in a taxi at night, beautiful, realistic, masterpiece."* | `@seo-hee` · `[0–3s]` 50mm through rain-speckled glass · `[6–8s]` 100mm macro, fingertip turning the pendant · Alexa Mini LF + Cooke Panchro/i · 24fps, 180° shutter, T2 · Vision3 500T grain · *"appear exactly as in her sheet; the tiny pendant stays small except in macro"* |
 
 No tag → no time → no lens → no light source → four wishes. Every word above is an instruction.
+
+<a id="see-it-in-action"></a>
+## 📸 See it in action
+
+Four frames, four rules — this is what "realistic" is made of:
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="assets/demo-character-sheet-face.jpg" alt="Character sheet panel 1: full-body front view of a boy in a faded blue t-shirt and red trousers on a plain light-grey backdrop, flat even light">
+      <br><strong>L1 · The sheet is the actor's ID card.</strong><br>
+      Panel 1 (front) of a character sheet — plain grey, flat light, unique marks, real wear. The full sheet adds the back panel and a large face close-up. In every later prompt: <em>tag, never describe</em>.
+    </td>
+    <td width="50%">
+      <img src="assets/demo-location-classroom.jpg" alt="Village classroom interior with green walls, blackboard, wooden benches and hard morning sun pooling across the floor from a barred window">
+      <br><strong>L1 · The window is your light map.</strong><br>
+      One locked classroom: green walls, blackboard, benches, hard sun camera-right. Write the light once — <em>"window camera-right, hard morning sun, one key light"</em> — and the room never moves between cuts.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="assets/demo-three-plane-chase.jpg" alt="Worm's-eye view of a man leaping between rooftops against the sky, huge soft red chillies falling in the foreground">
+      <br><strong>Three-plane rule · the biggest quality lever.</strong><br>
+      Soft chillies (foreground) → sharp runner (subject) → hazy rooftops (background), shot from the ground at 50mm. No wide lens, no effects — angle + light + a real foreground object.
+    </td>
+    <td width="50%">
+      <img src="assets/demo-product-perfume.jpg" alt="Luxury amber perfume bottle with matte black cap and blank gold label on black reflective surface with an orchid petal">
+      <br><strong>Product lock · describe the material, not the category.</strong><br>
+      Heavy glass, amber liquid, label facing camera and never covered, exactly two named lights. The camera <em>finds</em> the product — nobody presents it to the lens.
+    </td>
+  </tr>
+</table>
+
+<p align="center"><em>Demonstration images generated to illustrate the sheet and frame types codified in the guide — generate your own with the exact prompts in <a href="ai-filmmaking-field-guide/references/sheets-and-setup.md">sheets-and-setup.md</a> and <a href="ai-filmmaking-field-guide/references/templates-18.md">templates-18.md</a>.</em></p>
+
+### Generic prompt pack vs. Realistic AI Images
+
+| | Generic prompt pack | This skill |
+|---|---|---|
+| Prompt style | Wishes: *"cinematic, epic, 8K, beautiful"* | Instructions: body, lens, fps, shutter, light source, flaws |
+| Faces | Described in words → drift every clip | Sheet + `@tag` → same face for 40 clips |
+| Camera | "Handheld" (returns glassy gimbal) | Operator described: breathing float, focus hunting, late reframes |
+| Pacing | 6 events in 8 seconds | Counted: 8s = 1 event, 15s = 3, dead air prescribed |
+| Failures | Regenerate everything, hope | Symptom → cause line → change **ONE** line |
+| Cost discipline | Full-price renders to test ideas | 480p tests, 2–3 takes, upscale only winners (~76% saved in the guide's worked example) |
+| Output | One-off clips | A library + locked look that cuts as one film |
 
 ## How it works — the film stack
 
@@ -169,6 +216,7 @@ Thirteen film, five product. Pick the closest kind of scene, keep its camera and
 
 Plus the author's exact 20-second one-take rooftop-chase prompt, annotated block by block, at the end of the templates file.
 
+<a id="the-10-genre-looks"></a>
 ## 🎨 The 10 genre looks
 
 Pick one per film. Paste its block into every prompt; change only the action. Full camera/lens/light/grade specs and paste-ready blocks: [`SKILL.md` §10](ai-filmmaking-field-guide/SKILL.md).
@@ -204,6 +252,7 @@ Exact copy-paste generation prompts for all three (+ new-outfit sheets): [`refer
 
 </details>
 
+<a id="worked-examples"></a>
 ## 📚 Worked examples
 
 Filled, end-to-end examples you can study or copy: [`examples/`](examples/README.md) — a one-take chase adaptation, a character-sheet build, a K-drama reskin, a product-ad transfer, and a failed-clip diagnosis (symptom → cause line → one-line fix).
