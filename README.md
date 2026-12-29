@@ -2,12 +2,22 @@
   <img src="assets/hero-banner.jpg" alt="A film crew shooting on foot in a village lane at golden hour — soft red chillies in the foreground, camera operator and actor walking away into haze" width="100%">
 </p>
 
-<h1 align="center">🎬 AI Filmmaking Field Guide — Skill</h1>
+<h1 align="center">🎬 Realistic AI Images</h1>
 
 <p align="center">
-  <strong>Turn any AI video generator into a full film crew.</strong><br>
-  A strict, installable <a href="https://claude.com/docs/skills/how-to">Claude Skill</a> codified page-by-page from
+  <strong>Turn any AI video generator into a full film crew — and make images and clips that look filmed, not generated.</strong><br>
+  Powered by the <strong>AI Filmmaking Field Guide Skill</strong>: a strict, installable <a href="https://claude.com/docs/skills/how-to">Claude Skill</a> codified page-by-page from
   <em>The AI Filmmaking Field Guide</em> by <strong>Sujal Jaiswar</strong> (creator of <em>Desi Superhero</em>).
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#see-it-in-action">See it in action</a> ·
+  <a href="#the-18-templates">18 templates</a> ·
+  <a href="#the-10-genre-looks">Genre looks</a> ·
+  <a href="#worked-examples">Examples</a> ·
+  <a href="docs/INSTALL.md">Install guide</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
 </p>
 
 <p align="center">
@@ -110,7 +120,7 @@ The fill-in-the-blanks Master Template, Format A (Raw Village) and Format B (Tag
 ## 📦 What's inside
 
 ```
-ai-filmmaking-field-guide-skill/
+realistic-ai-images/
 ├── README.md                     ← you are here
 ├── LICENSE · NOTICE.md           ← MIT + attribution to the original guide
 ├── CONTRIBUTING.md · CHANGELOG.md
@@ -131,6 +141,7 @@ ai-filmmaking-field-guide-skill/
 └── .github/                      ← issue templates, PR template, CI validation
 ```
 
+<a id="the-18-templates"></a>
 ## 🎞️ The 18 templates
 
 Thirteen film, five product. Pick the closest kind of scene, keep its camera and look **exactly**, change only the story. Full prompts + how-to-use + why-it-works for each: [`references/templates-18.md`](ai-filmmaking-field-guide/references/templates-18.md).

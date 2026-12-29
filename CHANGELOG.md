@@ -3,6 +3,13 @@
 All notable changes to this skill are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- README flagship upgrade: "See it in action" demo gallery (character sheet panel, location light-map classroom, three-plane rooftop frame, product-lock perfume) with generated demonstration images in `assets/`, plus a generic-prompt-pack comparison table and section navigation.
+- Project published as **`realistic-ai-images`** on GitHub (slug for "Realistic AI Images"); the installable skill folder keeps its canonical name `ai-filmmaking-field-guide` so ZIP installs are unchanged.
+
 ## [1.0.0] — 2026-12-29
 
 ### Added

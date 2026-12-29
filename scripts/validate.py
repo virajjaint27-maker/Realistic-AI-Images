@@ -101,12 +101,17 @@ def main() -> int:
     for base in [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md")), *sorted((ROOT / "examples").glob("*.md"))]:
         if not base.exists():
             continue
-        for target in link_re.findall(base.read_text(encoding="utf-8")):
+        body = base.read_text(encoding="utf-8")
+        for target in link_re.findall(body):
             if target.startswith(("http://", "https://", "mailto:", "#")):
                 continue
             rel = target.split("#", 1)[0]
             if rel:
                 check(f"link {base.relative_to(ROOT)} -> {rel}", (base.parent / rel).exists())
+        for target in re.findall(r'<img[^>]+src="([^"]+)"', body):
+            if target.startswith(("http://", "https://", "data:")):
+                continue
+            check(f"image {base.relative_to(ROOT)} -> {target}", (base.parent / target).exists())
 
     # 8. dist artifacts
     single = ROOT / "dist" / "AI-Filmmaking-Field-Guide-STRICT-SINGLE-FILE.md"
