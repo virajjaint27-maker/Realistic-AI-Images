@@ -1,0 +1,3 @@
+display_name: "AI Filmmaking Field Guide"
+short_description: "Strict AI film prompts: locked sheets, one look block, 7-block timecoded prompts."
+default_prompt: "Use the AI Filmmaking Field Guide skill strictly: build locked @tag sheets and one look block first, then write timecoded 7-block prompts with a lens in every beat and behaviour-only emotions. Run the pre-flight check before delivering any final prompt."

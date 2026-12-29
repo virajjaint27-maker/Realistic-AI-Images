@@ -1,0 +1,23 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local secrets — never commit tokens
+.env
+.env.*
+*.pem
+*token*
+
+# Release build scratch (rebuild with scripts/package.sh)
+*.tmp
+build/

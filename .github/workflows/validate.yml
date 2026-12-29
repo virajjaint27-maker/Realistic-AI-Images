@@ -1,0 +1,43 @@
+name: Validate skill
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test deps
+        run: python -m pip install --quiet pyyaml pytest
+
+      - name: Validate skill structure and contracts
+        run: python scripts/validate.py
+
+      - name: Run contract tests
+        run: python -m pytest tests/ -q
+
+      - name: Check dist artifacts are in sync
+        run: |
+          bash scripts/package.sh
+          git diff --exit-code -- dist/ || (echo "::error::dist/ is out of sync — run scripts/package.sh and commit the result" && exit 1)
+
+      - name: Verify skill ZIP structure
+        run: |
+          python - <<'PY'
+          import zipfile
+          names = zipfile.ZipFile("dist/ai-filmmaking-field-guide.zip").namelist()
+          assert "ai-filmmaking-field-guide/SKILL.md" in names, names
+          assert all(n.startswith("ai-filmmaking-field-guide/") for n in names), names
+          print("ZIP structure OK:", names)
+          PY
