@@ -89,6 +89,24 @@ def test_no_todo_markers_in_skill():
         assert "TODO" not in body and "FIXME" not in body, p
 
 
+def test_prompt_book_56_merged():
+    pb = SKILL_DIR / "references" / "prompt-book-56.md"
+    assert pb.exists()
+    text = pb.read_text(encoding="utf-8")
+    ids = re.findall(r"^### ([A-F]\d{2}) —", text, re.M)
+    expected = (
+        [f"A{n:02d}" for n in range(1, 11)] + [f"B{n:02d}" for n in range(1, 10)]
+        + [f"C{n:02d}" for n in range(1, 6)] + [f"D{n:02d}" for n in range(1, 10)]
+        + [f"E{n:02d}" for n in range(1, 22)] + [f"F{n:02d}" for n in range(1, 3)]
+    )
+    assert ids == expected
+    # merged skill must govern the Prompt Book library
+    skill = skill_text()
+    assert "prompt-book-56.md" in skill
+    assert "7A." in skill  # Prompt Book merge section
+    assert "74" in skill  # combined library count
+
+
 def test_validate_script_passes():
     result = subprocess.run(
         [sys.executable, str(ROOT / "scripts" / "validate.py")],

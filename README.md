@@ -7,7 +7,7 @@
 <p align="center">
   <strong>Turn any AI video generator into a full film crew — and make images and clips that look filmed, not generated.</strong><br>
   Powered by the <strong>AI Filmmaking Field Guide Skill</strong>: a strict, installable <a href="https://claude.com/docs/skills/how-to">Claude Skill</a> codified page-by-page from
-  <em>The AI Filmmaking Field Guide</em> by <strong>Sujal Jaiswar</strong> (creator of <em>Desi Superhero</em>).
+  <em>The AI Filmmaking Field Guide</em> **+** <em>The Prompt Book</em> (56 prompts, collections A–F) by <strong>Sujal Jaiswar</strong> (creator of <em>Desi Superhero</em>) — **74 prompts in one merged library.**
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-blue.svg" alt="Version 1.0.0">
+  <img src="https://img.shields.io/badge/version-1.1.0-blue.svg" alt="Version 1.1.0">
   <img src="https://img.shields.io/badge/Claude%20Skill-SKILL.md-lightgrey.svg" alt="Claude Skill">
-  <img src="https://img.shields.io/badge/Templates-18%20(13%20film%20%2B%205%20product)-brightgreen.svg" alt="18 templates">
+  <img src="https://img.shields.io/badge/Prompts-74%20(18%20templates%20%2B%2056%20Prompt%20Book)-brightgreen.svg" alt="74 prompts">
   <img src="https://img.shields.io/badge/Genre%20looks-10%20locked%20blocks-orange.svg" alt="10 genre looks">
   <a href="https://github.com/virajjaint27-maker/realistic-ai-images/actions/workflows/validate.yml"><img src="https://github.com/virajjaint27-maker/realistic-ai-images/actions/workflows/validate.yml/badge.svg" alt="Validate"></a>
 </p>
@@ -174,6 +174,7 @@ realistic-ai-images/
 │   ├── agents/openai.yaml        ← optional Codex/GPT metadata
 │   └── references/
 │       ├── templates-18.md       ← 13 film + 5 product copy-paste templates
+│       ├── prompt-book-56.md     ← Prompt Book A–F: 10 exact + 46 templates
 │       └── sheets-and-setup.md   ← exact sheet prompts, Project setup, shortcuts
 ├── dist/                         ← release artifacts (single-file edition + skill ZIP)
 ├── docs/
@@ -213,6 +214,21 @@ Thirteen film, five product. Pick the closest kind of scene, keep its camera and
 | 18 | Food & drink ad | Product · textures first, hands only | 8s | Packaging/dish reference |
 
 Plus the author's exact 20-second one-take rooftop-chase prompt, annotated block by block, at the end of the templates file.
+
+### ➕ Now merged: The Prompt Book — 56 more prompts (A–F)
+
+The second book by the same author is folded into this skill as a production library with its own ID system, goal index and yellow-blank law (§7A). Full texts: [`references/prompt-book-56.md`](ai-filmmaking-field-guide/references/prompt-book-56.md).
+
+| Collection | Contents | Count |
+|---|---|---|
+| **A · Desi Superhero Exact** | The Rooftop Chase, cliff jump, revolver-in-rain POV (focus-pull beats), rickshaw chase, cycle-shop brawl, flashback dissolve, paper-boat grief, hero's return, fight ground, wedding DJ | 10 |
+| **B · Desi Superhero Templates** | Radio Uncle, friend arrives, hero introduction, wedding photobomb, stolen mojaris, lollipop kidnap, hand-pump childhood, daatun walk, old saloon montage | 9 |
+| **C · Behind the Scenes** | Camera puja, costume continuity, candid sunscreen & face-wash product placement, forgotten-camera found footage | 5 |
+| **D · Korean Drama** | Golden Hills trailer, hanok-alley collision, forensic lab, foam experiment, taxi at dusk, four funerals, the coffin ×2, height-mark flashback | 9 |
+| **E · Night Street Reel** | The Wake one-take + 8 fast shots + 12 calm coverage shots (E10–E21 map 1:1 onto the 12-shot coverage kit) | 21 |
+| **F · Product** | Streetwear puff-print film + streetwear commercial shot list (front/back print lock) | 2 |
+
+**Selection rule:** goal index first (Prompt Book ID), Field Guide template when you want the clean blank lesson. Overlap map (chase, reaction, hero intro, night reel, apparel…) lives in `SKILL.md` §7A so the two books never fight.
 
 <a id="the-10-genre-looks"></a>
 ## 🎨 The 10 genre looks
@@ -270,6 +286,7 @@ CI runs the same checks on every push (`.github/workflows/validate.yml`). The `d
 ## 🛣️ Roadmap
 
 - [x] v1.0 — Complete skill: SKILL.md, 18 templates, sheet prompts, single-file edition, validation + CI
+- [x] v1.1 — **Merged *The Prompt Book***: +56 prompts (A–F) = 74-prompt library, goal-index selection, BTS mode, E-reel assembly system
 - [ ] Community template submissions (see [CONTRIBUTING.md](CONTRIBUTING.md) for the required format)
 - [ ] More filled examples per genre (horror, night-action coverage reel, apparel front/back lock)
 - [ ] Tool adapters: Sora / Runway / Pika notes that map the same 7 blocks without changing the look law
@@ -283,7 +300,7 @@ Be kind, be specific, change one variable. 😉
 
 ## 🙏 Credits & license
 
-- **Original source:** *The AI Filmmaking Field Guide* by **Sujal Jaiswar**, creator of *Desi Superhero* — production notes, sheets, prompts and camera rules codified here. This repo is a faithful skill edition of that guide; see [NOTICE.md](NOTICE.md).
+- **Original sources:** *The AI Filmmaking Field Guide* **and** *The Prompt Book* (56 prompts, collections A–F) by **Sujal Jaiswar**, creator of *Desi Superhero* — production notes, sheets, prompts and camera rules codified here. This repo is a faithful merged skill edition of both books; see [NOTICE.md](NOTICE.md).
 - **Skill packaging, validation tooling, docs and examples:** the contributors of this repository.
 - **License:** MIT (see [LICENSE](LICENSE)) for the skill packaging and tooling in this repo, with attribution to the original guide as recorded in NOTICE.md. Please keep the credit line when you fork or ship your own films with it.
 

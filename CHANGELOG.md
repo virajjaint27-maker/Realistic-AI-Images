@@ -3,6 +3,15 @@
 All notable changes to this skill are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] — 2026-12-29
+
+### Added
+
+- ***The Prompt Book* merged into the skill** (Sujal Jaiswar, Edition 1 · 2026): all 56 prompts converted to a copy-paste reference (`references/prompt-book-56.md`) — A Desi Superhero Exact ×10, B Templates ×9, C Behind the Scenes ×5, D Korean Drama ×9, E Night Street Reel ×21, F Product ×2 — with goal index, info bars and yellow-blank placeholders normalized (`@CHARACTER_1` …). Combined library: **74 prompts**.
+- **SKILL.md §7A (new):** Prompt Book operating rules — ID/goal-index selection, yellow-blank law, exact-vs-template handling, Field Guide ↔ Prompt Book overlap map, A03 focus-pull/framing locks, Collection C BTS mode exception, D/E/F collection systems (E01 wake + fast/calm coverage assembly, F front/back + puff-print locks), and the safety override for generating your own versions of exact risky beats.
+- README: merged-library collections table, overlap guidance, version badge 1.1.0.
+- Validator + contract tests now enforce the 56-prompt library (IDs A01–F02 in order, no spaced placeholders) and the single-file Appendix C.
+
 ## [Unreleased]
 
 ### Added

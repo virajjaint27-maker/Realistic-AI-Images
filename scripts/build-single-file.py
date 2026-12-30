@@ -21,7 +21,7 @@ HEADER = """# AI Filmmaking Field Guide — STRICT SINGLE-FILE SKILL
 > No banned words. Never describe a face/outfit/room a sheet or @tag already shows.
 > Never write emotion adjectives alone — physical behaviour only.
 > Run the Pre-flight Check (section 13) and fix the prompt until every box passes BEFORE delivering any final prompt.
-> Source: The AI Filmmaking Field Guide by Sujal Jaiswar (Desi Superhero), codified exactly. Do not add outside techniques.
+> Sources: The AI Filmmaking Field Guide + The Prompt Book (56 prompts A-F) by Sujal Jaiswar (Desi Superhero), codified exactly. Do not add outside techniques.
 
 ---
 """
@@ -39,6 +39,7 @@ def main() -> int:
     skill = (SKILL_DIR / "SKILL.md").read_text(encoding="utf-8")
     templates = (SKILL_DIR / "references" / "templates-18.md").read_text(encoding="utf-8")
     setup = (SKILL_DIR / "references" / "sheets-and-setup.md").read_text(encoding="utf-8")
+    prompt_book = (SKILL_DIR / "references" / "prompt-book-56.md").read_text(encoding="utf-8")
 
     out = (
         HEADER
@@ -47,6 +48,8 @@ def main() -> int:
         + templates.rstrip()
         + "\n\n---\n\n# APPENDIX B — REFERENCES (part of this skill, must be used exactly)\n\n"
         + setup.rstrip()
+        + "\n\n---\n\n# APPENDIX C — REFERENCES (part of this skill, must be used exactly)\n\n"
+        + prompt_book.rstrip()
         + "\n"
     )
     dest = ROOT / "dist" / "AI-Filmmaking-Field-Guide-STRICT-SINGLE-FILE.md"

@@ -1,6 +1,6 @@
 ---
 name: ai-filmmaking-field-guide
-description: "Use for any AI film/video prompt, shot list, character, location or prop sheet prompt, genre look block, generation fix, or edit/pre-flight check. Strictly applies Sujal Jaiswar's AI Filmmaking Field Guide (Desi Superhero): locked sheets and tags, one locked look block, timecoded 7-block prompts, physical behaviour, cheap tests. Follow exactly; do not improvise against it."
+description: "Use for any AI film/video prompt, shot list, character, location or prop sheet prompt, genre look block, generation fix, or edit/pre-flight check. Strictly applies Sujal Jaiswar's AI Filmmaking Field Guide + The Prompt Book (Desi Superhero): locked sheets and tags, one locked look block, timecoded 7-block prompts, physical behaviour, 74-prompt library (18 templates + 56 Prompt Book A-F), cheap tests. Follow exactly; do not improvise against it."
 ---
 
 # AI Filmmaking Field Guide — Strict Skill
@@ -17,9 +17,10 @@ description: "Use for any AI film/video prompt, shot list, character, location o
 > named rule — then you may break it ONLY by replacing it with a clearer
 > rule, and you must state the replacement in one line.
 >
-> Source: *The AI Filmmaking Field Guide* by Sujal Jaiswar (creator of
-> *Desi Superhero*), 65 pp. Everything below is that guide, codified.
-> Do not add techniques from outside it. Do not soften a MUST into a MAYBE.
+> Sources: *The AI Filmmaking Field Guide* (65 pp.) **and** *The Prompt
+> Book* (56 prompts, collections A–F), both by Sujal Jaiswar (creator of
+> *Desi Superhero*). Everything below codifies those two books. Do not
+> add techniques from outside them. Do not soften a MUST into a MAYBE.
 
 The one line the whole guide reduces to: **Specify everything that must not
 change. Describe only what must.**
@@ -41,10 +42,15 @@ names, then one paste-ready prompt per scene. Never write all scenes in
 one dump unless asked; write one prompt per scene when asked.
 
 **Mode B — Template mode (user has an idea, no project/sheets yet).**
-Pick the closest of the 18 templates in `references/templates-18.md`
-(same kind of scene = best result: chase for chase, quiet for quiet).
-Keep that template's structure, camera and look **exactly**; change ONLY
-the story (plus tags, duration, time of day as instructed). If sheets/tags
+Pick the closest prompt in the combined 74-prompt library — the 18
+templates in `references/templates-18.md` plus the 56 Prompt Book prompts
+(A–F) in `references/prompt-book-56.md` — using the Prompt Book's
+goal index first (chase/comedy/emotion/hero-entrance/kids/romance/
+product/BTS/night-reel), then kind-of-scene match (same kind of scene =
+best result: chase for chase, quiet for quiet; see §7A for the overlap
+map). Keep that prompt's structure, camera and look **exactly**; change
+ONLY the story and the yellow blanks (plus tags, duration, time of day
+as instructed). If sheets/tags
 or a look block are missing, state provisional `@char_/@loc_/@prop_` tags
 and the template's look block as the provisional lock, and tell the user
 to build the sheets (§4) before generating. NEVER invent a face, outfit or
@@ -457,6 +463,75 @@ the panel already sets camera and light, keep the prompt for WHAT HAPPENS.
 
 ---
 
+## 7A. The Prompt Book merge — the 56-prompt production library (A–F)
+
+*The Prompt Book* is the Field Guide's prompt library: **56 prompts in 6
+collections — A Desi Superhero Exact (A01–A10), B Desi Superhero Templates
+(B01–B09), C Behind the Scenes (C01–C05), D Korean Drama (D01–D09),
+E Night Street Reel (E01–E21), F Product (F01–F02)** — full texts in
+`references/prompt-book-56.md`. Combined with the Field Guide's 18
+templates the library is **74 prompts**. Rules for using it:
+
+- **IDs are addresses.** Every prompt has an ID (collection letter +
+  number) and an info bar (Type · Best for · Length · You need). Select by
+  the goal index first — chase/action → A01–A05, A09 · comedy →
+  A10, B01, B02, B04–B06, D03, D04 · dark comedy → D06–D08 · emotional/
+  flashback → A06, A07, D05, D09 · hero entrance → A08, B03 · kids/village
+  life → B06–B09 · romance/trailer → D01, D02 · reel → E · product →
+  C03, C04, F01, F02 · BTS/found footage → C01, C02, C05.
+- **Yellow blanks law.** `@CHARACTER_1`, `@LOCATION_1`, `@PROP_1` … are
+  placeholders: same number = same element everywhere in that prompt.
+  Fill every blank with the user's saved-element tag; never merge two
+  numbers, never drop a numbered element, never describe what the sheet
+  shows. Honour the info bar's **You need** counts as the headcount law.
+- **Exact ≠ template.** Collection A preserves the author's real tags and
+  wording — study it, then swap every `@tag` for the user's own element
+  role-for-role, count-for-count. Collections B–F are blank templates:
+  structure/look/AVOID stay locked, only blanks + story change.
+- **Overlap map (Field Guide ↔ Prompt Book).** FG01 chase ≈ PB A01
+  (identical 20s one-take) · FG06 reaction ≈ PB B01 Radio Uncle · FG07
+  hero intro ≈ PB B03 · FG04 victory walk ≈ PB A08 · FG05 silent fight ≈
+  PB A09/B02 family · FG10 K-romance is generalised by PB D01 (trailer),
+  D02 (collision) and D05 (the taxi anatomy shot) · FG11 night reel =
+  PB E in full · FG15 apparel ≈ PB F01/F02 (puff-print, front/back lock).
+  When both match, prefer the **Prompt Book ID** for a story-specific
+  scene and the **Field Guide template** for a clean blank lesson.
+- **A03's two transferable locks.** (1) `FRAMING (fixed for the whole
+  shot):` — write the geometry in numbers (camera position, subject
+  distance, degrees off axis) when one framing must survive a whole
+  take. (2) Timecode the *focus* like an action: a rack-focus story is
+  beats of "focus on X → shift → hold → shift back", only one plane ever
+  sharp. Generalise both to any POV/insert shot.
+- **Collection C (BTS) is a mode exception, stated plainly.** BTS/found-
+  footage prompts deliberately replace the locked cinema look with a
+  clearer rule: small handheld camera in a crew member's hands, hand
+  zoom-button moves, autofocus hunting, auto white balance/exposure
+  recovering to light, no grade, real time, nobody performing. Use C
+  ONLY for behind-the-scenes/found-footage/candid-product beats — never
+  let the BTS register leak into story scenes of the same film.
+- **Collection D extends §10.** D01 trailer and D02 collision carry the
+  K-drama look (§10.02) at full length; D06 cuts land on the mourning
+  rhythm; D07/D08 are the extended "trying to cry" ceiling exercise
+  (§8) — restraint held across a whole scene, eyes dry. D03/D04 comedy-
+  drama labs keep the deadpan lock (§10.07): nobody knows it's funny.
+- **Collection E is a reel system, not 21 loose prompts.** Assemble:
+  E01 *The Wake* one-take (operator walks, bike tears past inches from
+  the lens, wake shake decays naturally) + E02–E09 **fast** violent
+  shots + E10–E21 **calm** shots that map 1:1 onto the 12-shot coverage
+  kit (E10 establisher · E11 emotion · E12 signature texture · E13
+  detail hands · E14 kinetic wheel · E15 exit · E16 scale · E17
+  geography · E18 depth wipe · E19 creative reflection · E20 subjective
+  · E21 closer). Same look line pasted in every shot; cuts land on the
+  beat; pick violent (f/2) or calm (f/4) per shot type, never both.
+- **Collection F (apparel) hardens §10.10.** Front print ≠ back print —
+  never swapped; print finish named exactly (puff-print *subtle*:
+  visible through grazing light, **never invent extra elevation**);
+  print bends with fabric, no floating graphics; ABSOLUTE RULES repeat
+  the locks at the end where they're read last.
+- **Safety override still wins.** Exact texts (e.g. A03's revolver POV)
+  are preserved in the reference for study; when *generating the user's
+  own version* of any risky beat, apply §8 restaging first.
+
 ## 8. Directing performance & dialogue
 
 **Write actions, not emotions.** Models overact; "sad" returns a weeping
@@ -718,9 +793,14 @@ prompt with a warning label.
   the user edits; you keep the frame clean around their choice.
 
 **Reference files (MUST read the relevant one before answering):**
-- `references/templates-18.md` — all 18 copy-paste templates (13 film, 5
+- `references/templates-18.md` — all 18 Field Guide templates (13 film, 5
   product), each with duration, model note, and how-to-use. Pick the
   closest, keep its camera/look, change only the story.
+- `references/prompt-book-56.md` — all 56 Prompt Book prompts (A Exact
+  ×10, B Templates ×9, C Behind the Scenes ×5, D Korean Drama ×9,
+  E Night Street Reel ×21, F Product ×2) with goal index + info bars.
+  Select by goal (§7A), fill yellow blanks number-for-number, keep
+  structure/camera/look/AVOID locked. Combined library: **74 prompts**.
 - `references/sheets-and-setup.md` — exact sheet-generation prompts
   (character / new outfit / location / prop), the Claude Project
   instructions block, the free-ChatGPT shortcut messages, glossary,

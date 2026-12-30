@@ -30,7 +30,7 @@ Prompt packs give you wishes ("epic, cinematic, 8K"). This skill is a **producti
 
 ## Can I use it for ads/products, not just films?
 
-Yes — 5 of the 18 templates are product (ad, apparel, sneaker, bottle/liquid, food), plus genre look #10 (Product Ad). Product laws differ slightly: save the product as an element with label close-ups, describe exact mechanism/material behaviour, keep labels uncovered and facing camera, let the camera *find* the product (never presented to lens), and verify label/logo/colour/shape against the real product before posting.
+Yes — the merged library carries 9 product prompts: the Field Guide's 5 product templates (ad, apparel, sneaker, bottle/liquid, food), Prompt Book F01–F02 (streetwear puff-print film + commercial shot list), and C03–C04 candid product placements, plus genre look #10 (Product Ad). Product laws differ slightly: save the product as an element with label close-ups, describe exact mechanism/material behaviour, keep labels uncovered and facing camera, let the camera *find* the product (never presented to lens), and verify label/logo/colour/shape against the real product before posting.
 
 ## Can I translate / fork it?
 

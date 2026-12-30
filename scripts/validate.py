@@ -75,6 +75,20 @@ def main() -> int:
     nums = [int(n) for n in re.findall(r"^## Template (\d+)", tpl, re.M)]
     check("exactly 18 templates, sequential 01..18", nums == list(range(1, 19)), f"found {nums}")
 
+    # 3b. Prompt Book: exactly 56 prompts A01-F02
+    pb_path = SKILL_DIR / "references" / "prompt-book-56.md"
+    check("references/prompt-book-56.md exists", pb_path.exists())
+    if pb_path.exists():
+        pb = pb_path.read_text(encoding="utf-8")
+        ids = re.findall(r"^### ([A-F]\d{2}) —", pb, re.M)
+        expected = (
+            [f"A{n:02d}" for n in range(1, 11)] + [f"B{n:02d}" for n in range(1, 10)]
+            + [f"C{n:02d}" for n in range(1, 6)] + [f"D{n:02d}" for n in range(1, 10)]
+            + [f"E{n:02d}" for n in range(1, 22)] + [f"F{n:02d}" for n in range(1, 3)]
+        )
+        check("exactly 56 Prompt Book prompts A01-F02, in order", ids == expected, f"found {len(ids)}")
+        check("no spaced placeholders left (@ CHARACTER n)", not re.search(r"@ (CHARACTER|LOCATION|PROP) \d", pb))
+
     # 4. Contract markers in SKILL.md
     for marker in ["STRICT COMPLIANCE", "BANNED WORDS", "CAMERA & LOOK (LOCKED)", "AVOID:", "Pre-flight"]:
         check(f"SKILL.md contains {marker!r}", marker in text)
@@ -118,7 +132,7 @@ def main() -> int:
     check("dist single-file exists", single.exists(), "run scripts/package.sh")
     if single.exists():
         s = single.read_text(encoding="utf-8")
-        check("dist single-file contains skill + appendices", "STRICT COMPLIANCE" in s and "APPENDIX A" in s and "APPENDIX B" in s)
+        check("dist single-file contains skill + appendices", "STRICT COMPLIANCE" in s and "APPENDIX A" in s and "APPENDIX B" in s and "APPENDIX C" in s)
     check("dist skill ZIP exists", (ROOT / "dist" / "ai-filmmaking-field-guide.zip").exists(), "run scripts/package.sh")
 
     print()

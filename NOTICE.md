@@ -5,6 +5,7 @@
 This repository is a **skill edition** of:
 
 > ***The AI Filmmaking Field Guide*** — Edition 1, 2026
+> and ***The Prompt Book*** — Edition 1, 2026 (56 prompts, collections A–F)
 > by **Sujal Jaiswar**, creator of *Desi Superhero*
 > ("Learn from the making of Desi Superhero … with the real prompts,
 > sheets and shots from Desi Superhero.")
